@@ -1,0 +1,14 @@
+runs/
+.venv/
+__pycache__/
+.ruff_cache/
+MUJOCO_LOG.TXT
+
+.env
+.env.*
+*.log
+*.py[cod]
+.DS_Store
+*.pem
+*.key
+.pytest_cache/

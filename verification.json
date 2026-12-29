@@ -1,0 +1,2626 @@
+{
+  "versions": {
+    "mujoco": "4.0.0",
+    "numpy": "2.4.4",
+    "python": "3.12.12",
+    "platform": "macOS-15.7.3-arm64-arm-64bit"
+  },
+  "scene_sha256": "40a08cdbb1e5e780b639cfc546c07e2a94ec53753d36718784faa12372a395c5",
+  "nominal": {
+    "seed": 0,
+    "success": true,
+    "reason": "success",
+    "phase": "release",
+    "seconds": 36.52,
+    "placed": 3,
+    "parts": [
+      {
+        "held": 0,
+        "picked": true,
+        "transported": true,
+        "settled": 1375,
+        "placed": true,
+        "dropped": false,
+        "max_lift_m": 0.2392569747325968,
+        "dual_steps": 243,
+        "released": true,
+        "placed_at_s": 9.32,
+        "part": "red",
+        "bin": "red",
+        "error_mm": 1.9859962276921397,
+        "yaw_error_deg": 0.00926797147955205
+      },
+      {
+        "held": 0,
+        "picked": true,
+        "transported": true,
+        "settled": 708,
+        "placed": true,
+        "dropped": false,
+        "max_lift_m": 0.23936996479855646,
+        "dual_steps": 262,
+        "released": true,
+        "placed_at_s": 22.66,
+        "part": "blue",
+        "bin": "blue",
+        "error_mm": 1.9658035854079794,
+        "yaw_error_deg": null
+      },
+      {
+        "held": 0,
+        "picked": true,
+        "transported": true,
+        "settled": 15,
+        "placed": true,
+        "dropped": false,
+        "max_lift_m": 0.24088803477991563,
+        "dual_steps": 288,
+        "released": true,
+        "placed_at_s": 36.52,
+        "part": "yellow",
+        "bin": "yellow",
+        "error_mm": 1.8634448138063124,
+        "yaw_error_deg": 0.004341557910475006
+      }
+    ],
+    "attempts": [
+      {
+        "part": "red",
+        "xy": [
+          0.13391067009044838,
+          -0.4778759281005841
+        ],
+        "attempt": 1,
+        "contact": true,
+        "width_m": 0.04580354575758755,
+        "forces_N": [
+          46.61642950459637,
+          46.58191269766232
+        ]
+      },
+      {
+        "part": "blue",
+        "xy": [
+          0.1429178039149935,
+          -0.47660731770276077
+        ],
+        "attempt": 1,
+        "contact": true,
+        "width_m": 0.047730748936792716,
+        "forces_N": [
+          47.68914593674539,
+          46.637887869562725
+        ]
+      },
+      {
+        "part": "yellow",
+        "xy": [
+          0.13873138960217676,
+          -0.477875928100584
+        ],
+        "attempt": 1,
+        "contact": true,
+        "width_m": 0.04654721992440552,
+        "forces_N": [
+          46.30246086174255,
+          46.96061287918507
+        ]
+      }
+    ],
+    "retries": 0,
+    "recovered": 0,
+    "collisions": [],
+    "max_penetration_mm": 0.9978759694892307,
+    "misses": 0
+  },
+  "replay": {
+    "verified": true,
+    "steps": 1826,
+    "max_state_error": 0.0
+  },
+  "camera_sets": 75,
+  "views": [
+    "global",
+    "top",
+    "wrist",
+    "side"
+  ],
+  "evaluation": {
+    "vision": {
+      "metrics": {
+        "episodes": 10,
+        "parts": 30,
+        "placed": 30,
+        "pick_rate": 1.0,
+        "place_rate": 1.0,
+        "task_rate": 1.0,
+        "cycle_seconds": 12.501333333333333,
+        "throughput_per_hour": 287.9692832764505,
+        "mean_error_mm": 1.8704716048612977,
+        "mean_yaw_error_deg": 0.003742978088794703,
+        "drop_rate": 0.0,
+        "collision_rate": 0.0,
+        "retries": 0,
+        "recovery_rate": null,
+        "miss_rate": 0.0
+      },
+      "results": [
+        {
+          "seed": 100,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 36.64,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1339,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24051056951229358,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 10.16,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 2.841338128862098,
+              "yaw_error_deg": 0.007011723381412667
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 659,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.2392846509886765,
+              "dual_steps": 262,
+              "released": true,
+              "placed_at_s": 23.76,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 1.10725050979223,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23920555569934157,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 36.64,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 1.318092791487929,
+              "yaw_error_deg": 0.0005436762582098949
+            }
+          ],
+          "attempts": [
+            {
+              "part": "yellow",
+              "xy": [
+                0.13939170455441335,
+                -0.48221873308144897
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04676064536904533,
+              "forces_N": [
+                47.214191604263675,
+                45.991335582847654
+              ]
+            },
+            {
+              "part": "blue",
+              "xy": [
+                0.14185450020672088,
+                -0.47267878288981796
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04773257971715846,
+              "forces_N": [
+                46.87402381504528,
+                47.10586442944469
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.1353998105025962,
+                -0.48851104065465234
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04581019373444084,
+              "forces_N": [
+                46.679365750014796,
+                46.489140898536775
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.8897766438094035,
+          "misses": 0,
+          "feed_order": [
+            "yellow",
+            "blue",
+            "red"
+          ],
+          "speed_m_s": 0.1991385067419718,
+          "replay": {
+            "verified": true,
+            "steps": 1832,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 101,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 37.92,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1400,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23936444963439021,
+              "dual_steps": 261,
+              "released": true,
+              "placed_at_s": 10.22,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 1.5904982843390558,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 736,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23896803331248842,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 23.5,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 2.1201440079686473,
+              "yaw_error_deg": 0.0006058230640935306
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24160808412245818,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 37.92,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 2.1484138189077804,
+              "yaw_error_deg": 0.004712612290712275
+            }
+          ],
+          "attempts": [
+            {
+              "part": "blue",
+              "xy": [
+                0.14194608070136527,
+                -0.48438705632063994
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04771366192534876,
+              "forces_N": [
+                47.16753535736478,
+                47.06108445695483
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.13267176649564383,
+                -0.47336272164960824
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04622012021022459,
+              "forces_N": [
+                45.16050494278944,
+                46.6450226769909
+              ]
+            },
+            {
+              "part": "yellow",
+              "xy": [
+                0.13784354392308695,
+                -0.4685452466657516
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04655637959253277,
+              "forces_N": [
+                46.29629971354886,
+                47.09293597221811
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.8382900580651276,
+          "misses": 0,
+          "feed_order": [
+            "blue",
+            "red",
+            "yellow"
+          ],
+          "speed_m_s": 0.1398552583353933,
+          "replay": {
+            "verified": true,
+            "steps": 1896,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 102,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 36.660000000000004,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1342,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.2403211159576333,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 10.120000000000001,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 1.9594882876814854,
+              "yaw_error_deg": 0.004561515945287142
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 655,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23945139229767723,
+              "dual_steps": 262,
+              "released": true,
+              "placed_at_s": 23.86,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 1.16157888065064,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23904112502298183,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 36.660000000000004,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 0.42770434828573484,
+              "yaw_error_deg": 0.0003498844665519307
+            }
+          ],
+          "attempts": [
+            {
+              "part": "yellow",
+              "xy": [
+                0.13904382311717192,
+                -0.49069457737427674
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04655607937249359,
+              "forces_N": [
+                46.79653807972315,
+                46.86951742484433
+              ]
+            },
+            {
+              "part": "blue",
+              "xy": [
+                0.14259303255016775,
+                -0.4877095629982067
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.047754037114697605,
+              "forces_N": [
+                47.36234191600897,
+                47.0847412990681
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.13425423253285235,
+                -0.47863287947420446
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.046572469775751316,
+              "forces_N": [
+                45.671437842039424,
+                46.111788336323784
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.9171188846371745,
+          "misses": 0,
+          "feed_order": [
+            "yellow",
+            "blue",
+            "red"
+          ],
+          "speed_m_s": 0.19648587871005685,
+          "replay": {
+            "verified": true,
+            "steps": 1833,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 103,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 41.1,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1525,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24046699378957606,
+              "dual_steps": 290,
+              "released": true,
+              "placed_at_s": 10.9,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 2.154113471447884,
+              "yaw_error_deg": 0.005888051548228845
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 767,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23927183979260083,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 26.060000000000002,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 0.21560941385163895,
+              "yaw_error_deg": 0.009738590903925422
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23926797821099424,
+              "dual_steps": 262,
+              "released": true,
+              "placed_at_s": 41.1,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 2.6217549149081227,
+              "yaw_error_deg": null
+            }
+          ],
+          "attempts": [
+            {
+              "part": "yellow",
+              "xy": [
+                0.1374747122282348,
+                -0.4833309018848202
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04751630423579655,
+              "forces_N": [
+                44.76677293405153,
+                46.679008591281885
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.1335420199949827,
+                -0.4903082590728481
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04632975272886498,
+              "forces_N": [
+                45.8086767647075,
+                46.44082503730073
+              ]
+            },
+            {
+              "part": "blue",
+              "xy": [
+                0.1395692138850491,
+                -0.49235874771586036
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.047683895464662826,
+              "forces_N": [
+                47.118711256428455,
+                46.88073777034198
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.9816834229085468,
+          "misses": 0,
+          "feed_order": [
+            "yellow",
+            "red",
+            "blue"
+          ],
+          "speed_m_s": 0.1060795556565119,
+          "replay": {
+            "verified": true,
+            "steps": 2055,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 104,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 36.0,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1316,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24010729884037055,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 9.98,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 1.8338250927285626,
+              "yaw_error_deg": 0.007677761294139588
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 659,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23911344337068877,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 23.12,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 1.8316219739707575,
+              "yaw_error_deg": 7.0645476966999e-05
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.2392050765558086,
+              "dual_steps": 262,
+              "released": true,
+              "placed_at_s": 36.0,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 2.686720585265069,
+              "yaw_error_deg": null
+            }
+          ],
+          "attempts": [
+            {
+              "part": "yellow",
+              "xy": [
+                0.1402338629266564,
+                -0.49133745010584007
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.046583551485691974,
+              "forces_N": [
+                47.43262995908545,
+                46.18285417522958
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.13350330812511413,
+                -0.48855265806892123
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.0469160542321547,
+              "forces_N": [
+                45.35097975850053,
+                45.981212169780186
+              ]
+            },
+            {
+              "part": "blue",
+              "xy": [
+                0.14290985416581992,
+                -0.46865642219330134
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04770886736549897,
+              "forces_N": [
+                46.897795492026496,
+                46.9831330590618
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.9619680154163701,
+          "misses": 0,
+          "feed_order": [
+            "yellow",
+            "red",
+            "blue"
+          ],
+          "speed_m_s": 0.22303703715683676,
+          "replay": {
+            "verified": true,
+            "steps": 1800,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 105,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 34.44,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1276,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23938113342039694,
+              "dual_steps": 262,
+              "released": true,
+              "placed_at_s": 9.22,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 3.1933009287931253,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 664,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23915489365133571,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 21.46,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 0.09955214268922448,
+              "yaw_error_deg": 0.0013350725172181109
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24099488294413865,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 34.44,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 1.495475204285435,
+              "yaw_error_deg": 0.004163762584431667
+            }
+          ],
+          "attempts": [
+            {
+              "part": "blue",
+              "xy": [
+                0.14548866546452768,
+                -0.48065345171979595
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04773247227534022,
+              "forces_N": [
+                47.189439243504964,
+                47.05798307109574
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.1383430232237273,
+                -0.47040100850473454
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04579754510423647,
+              "forces_N": [
+                46.66928691561898,
+                46.44605981973893
+              ]
+            },
+            {
+              "part": "yellow",
+              "xy": [
+                0.14275468060717797,
+                -0.47381848957642164
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.046555046853520896,
+              "forces_N": [
+                46.6075145700036,
+                46.69372246092711
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.8608774399845309,
+          "misses": 0,
+          "feed_order": [
+            "blue",
+            "red",
+            "yellow"
+          ],
+          "speed_m_s": 0.29786494387031454,
+          "replay": {
+            "verified": true,
+            "steps": 1722,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 106,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 43.4,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1614,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23947825692917216,
+              "dual_steps": 262,
+              "released": true,
+              "placed_at_s": 11.42,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 2.882742511550425,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 858,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23913245996645419,
+              "dual_steps": 244,
+              "released": true,
+              "placed_at_s": 26.54,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 0.3114688371093006,
+              "yaw_error_deg": 8.643642829288129e-05
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24090257772501136,
+              "dual_steps": 289,
+              "released": true,
+              "placed_at_s": 43.4,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 3.724109673298736,
+              "yaw_error_deg": 0.007853195761832469
+            }
+          ],
+          "attempts": [
+            {
+              "part": "blue",
+              "xy": [
+                0.14043190552764964,
+                -0.48955666686771077
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.047741153307274645,
+              "forces_N": [
+                47.34376823668177,
+                47.10839649370948
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.13301025958005636,
+                -0.4812164858542431
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.046821064379941886,
+              "forces_N": [
+                46.42872692257324,
+                45.32723693357083
+              ]
+            },
+            {
+              "part": "yellow",
+              "xy": [
+                0.13675800981555353,
+                -0.4802856620804185
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04655718251238315,
+              "forces_N": [
+                46.66649633866958,
+                46.918315447354196
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.8637246897200734,
+          "misses": 0,
+          "feed_order": [
+            "blue",
+            "red",
+            "yellow"
+          ],
+          "speed_m_s": 0.08069667245773397,
+          "replay": {
+            "verified": true,
+            "steps": 2170,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 107,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 37.28,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1361,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24150460287616207,
+              "dual_steps": 289,
+              "released": true,
+              "placed_at_s": 10.36,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 3.2072288712945523,
+              "yaw_error_deg": 0.006101908542679053
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 671,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23938070932969172,
+              "dual_steps": 262,
+              "released": true,
+              "placed_at_s": 24.16,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 2.787515364099842,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23932551697602492,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 37.28,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 0.7309727702576296,
+              "yaw_error_deg": 0.0010821085950306105
+            }
+          ],
+          "attempts": [
+            {
+              "part": "yellow",
+              "xy": [
+                0.13706345275697784,
+                -0.47221030646723244
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04656576350972485,
+              "forces_N": [
+                46.79876691094502,
+                46.97909857105306
+              ]
+            },
+            {
+              "part": "blue",
+              "xy": [
+                0.13967921708334174,
+                -0.48896920139221584
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04769575066038904,
+              "forces_N": [
+                47.67925191358434,
+                46.685930492996675
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.1366316524476566,
+                -0.4911149652651053
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04597811874527826,
+              "forces_N": [
+                46.08456003553896,
+                46.64179061805166
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.9321252892608082,
+          "misses": 0,
+          "feed_order": [
+            "yellow",
+            "blue",
+            "red"
+          ],
+          "speed_m_s": 0.17568434547981165,
+          "replay": {
+            "verified": true,
+            "steps": 1864,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 108,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 35.82,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1343,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23920901561038146,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 9.26,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 0.09664671622273194,
+              "yaw_error_deg": 0.0006836971466237703
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 698,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23918449672395906,
+              "dual_steps": 262,
+              "released": true,
+              "placed_at_s": 22.16,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 2.134718940113693,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24022298313513726,
+              "dual_steps": 289,
+              "released": true,
+              "placed_at_s": 35.82,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 2.744332289037435,
+              "yaw_error_deg": 0.005499559336290963
+            }
+          ],
+          "attempts": [
+            {
+              "part": "red",
+              "xy": [
+                0.13584174224684226,
+                -0.46639457018771446
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.045801017351623514,
+              "forces_N": [
+                46.26084293635143,
+                46.765169257246946
+              ]
+            },
+            {
+              "part": "blue",
+              "xy": [
+                0.14423010487734708,
+                -0.4737887565064557
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.047689439461680604,
+              "forces_N": [
+                46.716298699449446,
+                47.036311498119986
+              ]
+            },
+            {
+              "part": "yellow",
+              "xy": [
+                0.14040873967900602,
+                -0.484385772193208
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04711731130835358,
+              "forces_N": [
+                45.3638919199246,
+                46.546493268224786
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.9457123274435597,
+          "misses": 0,
+          "feed_order": [
+            "red",
+            "blue",
+            "yellow"
+          ],
+          "speed_m_s": 0.20806878881739155,
+          "replay": {
+            "verified": true,
+            "steps": 1791,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 109,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 35.78,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1308,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24180466495226163,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 9.92,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 3.1579915104789307,
+              "yaw_error_deg": 0.006323171983687405
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 634,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.2392405791314002,
+              "dual_steps": 261,
+              "released": true,
+              "placed_at_s": 23.400000000000002,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 2.5729695727428186,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23911976986983977,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 35.78,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 0.9569683037174158,
+              "yaw_error_deg": 0.0005703642502788446
+            }
+          ],
+          "attempts": [
+            {
+              "part": "yellow",
+              "xy": [
+                0.14161653129026386,
+                -0.4651848521760733
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04655424262160987,
+              "forces_N": [
+                47.02298393564295,
+                46.623733952329225
+              ]
+            },
+            {
+              "part": "blue",
+              "xy": [
+                0.14047063011637553,
+                -0.46640271815798373
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04773387122818137,
+              "forces_N": [
+                47.235557634578186,
+                46.835501873962606
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.13960652520540107,
+                -0.483162873813797
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04581549579224565,
+              "forces_N": [
+                45.80989280063737,
+                46.808700341738884
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.9675588685634784,
+          "misses": 0,
+          "feed_order": [
+            "yellow",
+            "blue",
+            "red"
+          ],
+          "speed_m_s": 0.23751901891110927,
+          "replay": {
+            "verified": true,
+            "steps": 1789,
+            "max_state_error": 0.0
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "metrics": {
+        "episodes": 10,
+        "parts": 30,
+        "placed": 30,
+        "pick_rate": 1.0,
+        "place_rate": 1.0,
+        "task_rate": 1.0,
+        "cycle_seconds": 12.498666666666669,
+        "throughput_per_hour": 288.03072327714955,
+        "mean_error_mm": 1.9548527849518065,
+        "mean_yaw_error_deg": 0.004260240164103349,
+        "drop_rate": 0.0,
+        "collision_rate": 0.0,
+        "retries": 0,
+        "recovery_rate": null,
+        "miss_rate": 0.0
+      },
+      "results": [
+        {
+          "seed": 100,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 36.64,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1339,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24062129254926393,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 10.16,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 1.87513755518711,
+              "yaw_error_deg": 0.0050594722889334845
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 659,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.2399364968010486,
+              "dual_steps": 262,
+              "released": true,
+              "placed_at_s": 23.76,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 0.43223236245439955,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23888299451011832,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 36.64,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 0.29801575293893495,
+              "yaw_error_deg": 0.0005627575707175632
+            }
+          ],
+          "attempts": [
+            {
+              "part": "yellow",
+              "xy": [
+                0.1405,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04656560140586656,
+              "forces_N": [
+                47.152958617722796,
+                46.335531831121
+              ]
+            },
+            {
+              "part": "blue",
+              "xy": [
+                0.14350000000000002,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04773238315933764,
+              "forces_N": [
+                47.41546958422231,
+                47.38913564750388
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.1365,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.045809089877109216,
+              "forces_N": [
+                46.187312126583095,
+                46.34260673497644
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.522323034258732,
+          "misses": 0,
+          "feed_order": [
+            "yellow",
+            "blue",
+            "red"
+          ],
+          "speed_m_s": 0.1991385067419718,
+          "replay": {
+            "verified": true,
+            "steps": 1832,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 101,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 37.92,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1400,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.2393976430607431,
+              "dual_steps": 262,
+              "released": true,
+              "placed_at_s": 10.22,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 0.4131928955849707,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 736,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.239365133508787,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 23.5,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 2.6665690434803015,
+              "yaw_error_deg": 0.0010085889520286674
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24118391032156253,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 37.92,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 0.07202208192980328,
+              "yaw_error_deg": 0.0042017796288691235
+            }
+          ],
+          "attempts": [
+            {
+              "part": "blue",
+              "xy": [
+                0.14350000000000002,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.047714252230293616,
+              "forces_N": [
+                47.62526790109255,
+                46.75219591692965
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.1365,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04580560591870973,
+              "forces_N": [
+                45.70521355761975,
+                47.26237049576961
+              ]
+            },
+            {
+              "part": "yellow",
+              "xy": [
+                0.1405,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.046589785203028665,
+              "forces_N": [
+                46.29089947088008,
+                47.305073507250384
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.903332967343109,
+          "misses": 0,
+          "feed_order": [
+            "blue",
+            "red",
+            "yellow"
+          ],
+          "speed_m_s": 0.1398552583353933,
+          "replay": {
+            "verified": true,
+            "steps": 1896,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 102,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 36.660000000000004,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1342,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24037132804635222,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 10.120000000000001,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 1.2403922851166918,
+              "yaw_error_deg": 0.004194970552666364
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 655,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23960355847498419,
+              "dual_steps": 261,
+              "released": true,
+              "placed_at_s": 23.86,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 0.30710840321492777,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23915761602079313,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 36.660000000000004,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 1.7753172247852576,
+              "yaw_error_deg": 0.0013308040273710823
+            }
+          ],
+          "attempts": [
+            {
+              "part": "yellow",
+              "xy": [
+                0.1405,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04673604155998409,
+              "forces_N": [
+                45.272849437383044,
+                46.75531860344927
+              ]
+            },
+            {
+              "part": "blue",
+              "xy": [
+                0.14350000000000002,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04773541575251668,
+              "forces_N": [
+                47.51332875769914,
+                47.00528565746685
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.1365,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.046682001808339396,
+              "forces_N": [
+                45.23499168488081,
+                46.37585681877226
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.6983683948110775,
+          "misses": 0,
+          "feed_order": [
+            "yellow",
+            "blue",
+            "red"
+          ],
+          "speed_m_s": 0.19648587871005685,
+          "replay": {
+            "verified": true,
+            "steps": 1833,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 103,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 41.06,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1524,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24071427653794067,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 10.88,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 2.1431008592769234,
+              "yaw_error_deg": 0.00412750184129698
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 766,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23900025585145726,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 26.04,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 3.496780051210772,
+              "yaw_error_deg": 0.0012829777299819415
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23929585742762086,
+              "dual_steps": 262,
+              "released": true,
+              "placed_at_s": 41.06,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 2.017950969164795,
+              "yaw_error_deg": null
+            }
+          ],
+          "attempts": [
+            {
+              "part": "yellow",
+              "xy": [
+                0.1405,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04656638348027052,
+              "forces_N": [
+                47.058920985887895,
+                46.46403982256272
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.1365,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04580373297113659,
+              "forces_N": [
+                46.45866889070323,
+                46.41317508684973
+              ]
+            },
+            {
+              "part": "blue",
+              "xy": [
+                0.14350000000000002,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.047683608410531826,
+              "forces_N": [
+                47.54744848640541,
+                46.62593959232935
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.8558361718146168,
+          "misses": 0,
+          "feed_order": [
+            "yellow",
+            "red",
+            "blue"
+          ],
+          "speed_m_s": 0.1060795556565119,
+          "replay": {
+            "verified": true,
+            "steps": 2053,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 104,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 36.0,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1316,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24044805545509831,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 9.98,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 1.138312389459,
+              "yaw_error_deg": 0.005168583095729408
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 659,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23878983234961274,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 23.12,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 0.5301962319126734,
+              "yaw_error_deg": 0.00127647566914764
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23933115219211767,
+              "dual_steps": 261,
+              "released": true,
+              "placed_at_s": 36.0,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 2.0678927451555227,
+              "yaw_error_deg": null
+            }
+          ],
+          "attempts": [
+            {
+              "part": "yellow",
+              "xy": [
+                0.1405,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.0465604852359835,
+              "forces_N": [
+                46.3819926785237,
+                46.595451658431024
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.1365,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04583908965589546,
+              "forces_N": [
+                45.59108660961831,
+                46.56248536277409
+              ]
+            },
+            {
+              "part": "blue",
+              "xy": [
+                0.14350000000000002,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04772970658154254,
+              "forces_N": [
+                45.94149239714541,
+                47.68841247828689
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.8602488369306993,
+          "misses": 0,
+          "feed_order": [
+            "yellow",
+            "red",
+            "blue"
+          ],
+          "speed_m_s": 0.22303703715683676,
+          "replay": {
+            "verified": true,
+            "steps": 1800,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 105,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 34.46,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1277,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.239350825416537,
+              "dual_steps": 262,
+              "released": true,
+              "placed_at_s": 9.22,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 5.116434963281022,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 665,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.2394195004350668,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 21.46,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 2.150417114302271,
+              "yaw_error_deg": 1.266540104258003e-06
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.2410506112949076,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 34.46,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 7.289193226937241,
+              "yaw_error_deg": 0.029068719136882394
+            }
+          ],
+          "attempts": [
+            {
+              "part": "blue",
+              "xy": [
+                0.14350000000000002,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.047710342206060914,
+              "forces_N": [
+                47.35949124271022,
+                46.913486362725905
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.1365,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04579013788024231,
+              "forces_N": [
+                45.89555139937912,
+                47.20015502420533
+              ]
+            },
+            {
+              "part": "yellow",
+              "xy": [
+                0.1405,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04655221152572034,
+              "forces_N": [
+                46.515085270606285,
+                47.276489143123875
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.86193723508628,
+          "misses": 0,
+          "feed_order": [
+            "blue",
+            "red",
+            "yellow"
+          ],
+          "speed_m_s": 0.29786494387031454,
+          "replay": {
+            "verified": true,
+            "steps": 1723,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 106,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 43.38,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1613,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23928764581319775,
+              "dual_steps": 261,
+              "released": true,
+              "placed_at_s": 11.42,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 1.5350660809324697,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 857,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.2389595887469618,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 26.54,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 3.0079614952721263,
+              "yaw_error_deg": 0.0008790006433395598
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24068766119648968,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 43.38,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 0.8405570562005602,
+              "yaw_error_deg": 0.003753224500736042
+            }
+          ],
+          "attempts": [
+            {
+              "part": "blue",
+              "xy": [
+                0.14350000000000002,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04772159168104677,
+              "forces_N": [
+                47.562170288911446,
+                46.62786318431762
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.1365,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04679790718185072,
+              "forces_N": [
+                45.28278597731969,
+                45.96948396925153
+              ]
+            },
+            {
+              "part": "yellow",
+              "xy": [
+                0.1405,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.0469488987016036,
+              "forces_N": [
+                45.28359043104633,
+                46.95622076063393
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.8879117467780473,
+          "misses": 0,
+          "feed_order": [
+            "blue",
+            "red",
+            "yellow"
+          ],
+          "speed_m_s": 0.08069667245773397,
+          "replay": {
+            "verified": true,
+            "steps": 2169,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 107,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 37.24,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1360,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24108293838131115,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 10.34,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 1.0035898985207872,
+              "yaw_error_deg": 0.004285236990142528
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 670,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.2391416607347149,
+              "dual_steps": 262,
+              "released": true,
+              "placed_at_s": 24.14,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 1.181098476358935,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.239183717055133,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 37.24,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 0.3327817771331638,
+              "yaw_error_deg": 0.0007636673034138479
+            }
+          ],
+          "attempts": [
+            {
+              "part": "yellow",
+              "xy": [
+                0.1405,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.046595113144205016,
+              "forces_N": [
+                45.60368233601959,
+                47.655141802814576
+              ]
+            },
+            {
+              "part": "blue",
+              "xy": [
+                0.14350000000000002,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.047695633689249985,
+              "forces_N": [
+                46.783860719992646,
+                46.978463197007315
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.1365,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04578495668849755,
+              "forces_N": [
+                46.8139774212446,
+                46.36670560198301
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.8773697015870273,
+          "misses": 0,
+          "feed_order": [
+            "yellow",
+            "blue",
+            "red"
+          ],
+          "speed_m_s": 0.17568434547981165,
+          "replay": {
+            "verified": true,
+            "steps": 1862,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 108,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 35.82,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1343,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23941099792338807,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 9.26,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 0.9323594488745846,
+              "yaw_error_deg": 0.0021742521915834195
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 698,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.2397928622900273,
+              "dual_steps": 261,
+              "released": true,
+              "placed_at_s": 22.16,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 2.7130509978567527,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24041815430329486,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 35.82,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 3.682661311433356,
+              "yaw_error_deg": 0.00889868073893962
+            }
+          ],
+          "attempts": [
+            {
+              "part": "red",
+              "xy": [
+                0.1365,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.045800359895285456,
+              "forces_N": [
+                45.74203230607771,
+                47.31048495827729
+              ]
+            },
+            {
+              "part": "blue",
+              "xy": [
+                0.14350000000000002,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.047689090332817353,
+              "forces_N": [
+                47.41722975335207,
+                47.32843947770003
+              ]
+            },
+            {
+              "part": "yellow",
+              "xy": [
+                0.1405,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04655678060419961,
+              "forces_N": [
+                46.4497307670057,
+                46.443368879164
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.8634239757404413,
+          "misses": 0,
+          "feed_order": [
+            "red",
+            "blue",
+            "yellow"
+          ],
+          "speed_m_s": 0.20806878881739155,
+          "replay": {
+            "verified": true,
+            "steps": 1791,
+            "max_state_error": 0.0
+          }
+        },
+        {
+          "seed": 109,
+          "success": true,
+          "reason": "success",
+          "phase": "release",
+          "seconds": 35.78,
+          "placed": 3,
+          "parts": [
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 1308,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.24112382411779024,
+              "dual_steps": 288,
+              "released": true,
+              "placed_at_s": 9.92,
+              "part": "yellow",
+              "bin": "yellow",
+              "error_mm": 3.1589227603514365,
+              "yaw_error_deg": 0.006364028934198027
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 634,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23949223960938074,
+              "dual_steps": 262,
+              "released": true,
+              "placed_at_s": 23.400000000000002,
+              "part": "blue",
+              "bin": "blue",
+              "error_mm": 0.8503166732180485,
+              "yaw_error_deg": null
+            },
+            {
+              "held": 0,
+              "picked": true,
+              "transported": true,
+              "settled": 15,
+              "placed": true,
+              "dropped": false,
+              "max_lift_m": 0.23917270011690264,
+              "dual_steps": 243,
+              "released": true,
+              "placed_at_s": 35.78,
+              "part": "red",
+              "bin": "red",
+              "error_mm": 4.376951417009353,
+              "yaw_error_deg": 0.0008028149459850339
+            }
+          ],
+          "attempts": [
+            {
+              "part": "yellow",
+              "xy": [
+                0.1405,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.046557035815601784,
+              "forces_N": [
+                46.56847112772003,
+                47.060541353644325
+              ]
+            },
+            {
+              "part": "blue",
+              "xy": [
+                0.14350000000000002,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.04774726106154756,
+              "forces_N": [
+                46.07570950305761,
+                47.67775377330789
+              ]
+            },
+            {
+              "part": "red",
+              "xy": [
+                0.1365,
+                -0.48
+              ],
+              "attempt": 1,
+              "contact": true,
+              "width_m": 0.045792501125109575,
+              "forces_N": [
+                46.41091801696648,
+                46.61039517950598
+              ]
+            }
+          ],
+          "retries": 0,
+          "recovered": 0,
+          "collisions": [],
+          "max_penetration_mm": 0.7185888809058689,
+          "misses": 0,
+          "feed_order": [
+            "yellow",
+            "blue",
+            "red"
+          ],
+          "speed_m_s": 0.23751901891110927,
+          "replay": {
+            "verified": true,
+            "steps": 1789,
+            "max_state_error": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "recovery": {
+    "seed": 42,
+    "success": true,
+    "reason": "success",
+    "phase": "release",
+    "seconds": 16.6,
+    "placed": 1,
+    "parts": [
+      {
+        "held": 0,
+        "picked": true,
+        "transported": true,
+        "settled": 15,
+        "placed": true,
+        "dropped": false,
+        "max_lift_m": 0.2418489712399148,
+        "dual_steps": 288,
+        "released": true,
+        "placed_at_s": 16.6,
+        "part": "yellow",
+        "bin": "yellow",
+        "error_mm": 1.7817336122757117,
+        "yaw_error_deg": 0.003957061567152353
+      }
+    ],
+    "attempts": [
+      {
+        "part": "yellow",
+        "xy": [
+          0.22398723448479885,
+          -0.466368799332283
+        ],
+        "attempt": 1,
+        "contact": false,
+        "width_m": 0.03641594695909825,
+        "forces_N": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "part": "yellow",
+        "xy": [
+          0.13898723448479886,
+          -0.466368799332283
+        ],
+        "attempt": 2,
+        "contact": true,
+        "width_m": 0.04656263605439908,
+        "forces_N": [
+          47.054131201685834,
+          46.72500756788709
+        ]
+      }
+    ],
+    "retries": 1,
+    "recovered": 1,
+    "collisions": [],
+    "max_penetration_mm": 0.8621004480282918,
+    "misses": 0
+  },
+  "timeout": {
+    "seed": 0,
+    "success": false,
+    "reason": "timeout",
+    "phase": "feed",
+    "seconds": 1.0,
+    "placed": 0,
+    "parts": [
+      {
+        "held": 0,
+        "picked": false,
+        "transported": false,
+        "settled": 0,
+        "placed": false,
+        "dropped": false,
+        "max_lift_m": 0.0,
+        "dual_steps": 0,
+        "released": false,
+        "placed_at_s": null,
+        "part": "red",
+        "bin": "red",
+        "error_mm": 511.4063132955684,
+        "yaw_error_deg": 2.9261103069464353e-13
+      }
+    ],
+    "attempts": [],
+    "retries": 0,
+    "recovered": 0,
+    "collisions": [],
+    "max_penetration_mm": 0.19217221458434075,
+    "misses": 0
+  },
+  "failure_video": true
+}

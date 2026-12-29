@@ -1,0 +1,3 @@
+# Preserve the model checksum across platforms.
+/scene.xml -text
+open_workcell.command text eol=lf

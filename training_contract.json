@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "readiness": "CPU stop-and-pick environment and reference controllers tested on macOS arm64. No training or hardware transfer evaluation.",
+  "model": {
+    "path": "scene.xml",
+    "sha256": "40a08cdbb1e5e780b639cfc546c07e2a94ec53753d36718784faa12372a395c5",
+    "mujoco": "4.0.0",
+    "manifests": {
+      "vendor/robotiq_2f85/source.json": {
+        "sha256": "24d24e0e3dc3cc3d41ceadc12b2afe487b9e8f1e73a4906f8c526aecaa98b7cb",
+        "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/robotiq_2f85",
+        "notice": [
+          "robotiq_2f85/LICENSE"
+        ]
+      },
+      "vendor/universal_robots_ur5e/source.json": {
+        "sha256": "cb7cef92313c0457010c82865c2bc056064380144e809ecaec0cb0498a803e15",
+        "source": "https://github.com/google-deepmind/mujoco_menagerie/tree/0b8773ab17a2472e819ac366cd9f73d4df352435/universal_robots_ur5e",
+        "notice": [
+          "universal_robots_ur5e/LICENSE"
+        ]
+      }
+    },
+    "change_policy": "Rebuild after model edits. Changes to MJCF, assets, action mapping, physics or observation semantics require fresh recordings and validation."
+  },
+  "physics": {
+    "length": "m",
+    "mass": "kg",
+    "angles": "rad",
+    "time": "s",
+    "world": "right handed, +Z up, belt +X",
+    "quaternion": "wxyz",
+    "timestep": 0.002,
+    "integrator": "implicitfast",
+    "solver": "Newton",
+    "cone": "elliptic",
+    "impratio": 10.0,
+    "notes": [
+      "Belt speed is a contact surface velocity. Rollers, control panel and background are visual.",
+      "Static proxies represent the bench, cabinet and perimeter. Robot meshes and exclusions follow Menagerie. Pads, bin walls and moving stock participate in contact.",
+      "Nominal part masses and friction are simulation parameters. The hexagon is a convex mesh. No part attachment or pose correction during rollout."
+    ]
+  },
+  "initialization": {
+    "key": "ready",
+    "arm_ctrl": [
+      2.253392076,
+      -1.706952977,
+      1.695616562,
+      -1.582517056,
+      -1.570797051,
+      2.253392069,
+      0.0
+    ],
+    "belt_m_s": 0,
+    "presteps": 0,
+    "part_clearance_m": 0.0002,
+    "parts": {
+      "red": {
+        "pose": [
+          -0.07,
+          -0.48,
+          0.8262,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass_kg": 0.09,
+        "friction": 0.95,
+        "rgba": [
+          0.9399999976158142,
+          0.06800000369548798,
+          0.03400000184774399,
+          1.0
+        ]
+      },
+      "blue": {
+        "pose": [
+          -0.45,
+          -0.48,
+          0.8292,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass_kg": 0.112,
+        "friction": 1.02,
+        "rgba": [
+          0.02500000037252903,
+          0.27000001072883606,
+          0.9800000190734863,
+          1.0
+        ]
+      },
+      "yellow": {
+        "pose": [
+          -0.8300000000000001,
+          -0.48,
+          0.8242,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mass_kg": 0.076,
+        "friction": 1.1,
+        "rgba": [
+          1.0,
+          0.6899999976158142,
+          0.012000000104308128,
+          1.0
+        ]
+      }
+    },
+    "reset": "Fresh per-instance model copy, parameter sampling, keyframe, queue poses, forward kinematics. Recreate renderers and controllers after reset."
+  },
+  "robot": {
+    "joints": [
+      "shoulder_pan_joint",
+      "shoulder_lift_joint",
+      "elbow_joint",
+      "wrist_1_joint",
+      "wrist_2_joint",
+      "wrist_3_joint"
+    ],
+    "joint_limits_rad": [
+      [
+        -6.28319,
+        6.28319
+      ],
+      [
+        -6.28319,
+        6.28319
+      ],
+      [
+        -3.1415,
+        3.1415
+      ],
+      [
+        -6.28319,
+        6.28319
+      ],
+      [
+        -6.28319,
+        6.28319
+      ],
+      [
+        -6.28319,
+        6.28319
+      ]
+    ],
+    "controls": [
+      "shoulder_pan",
+      "shoulder_lift",
+      "elbow",
+      "wrist_1",
+      "wrist_2",
+      "wrist_3",
+      "fingers_actuator"
+    ],
+    "gripper": "Menagerie 2F-85 eight linkage joints with tendon and equality coupling",
+    "tcp": "tcp, world pose, local +Z approach, jaws along Y",
+    "sensors": [
+      "wrist_force",
+      "wrist_torque",
+      "left_touch",
+      "right_touch",
+      "photoeye"
+    ],
+    "cameras": {
+      "global": 40.0,
+      "hero": 41.0,
+      "top": 65.0,
+      "side": 36.0,
+      "debug": 48.0,
+      "wrist": 65.0
+    },
+    "camera_parameters": "Vertical FOV in degrees. K and camera_to_world at each capture. Camera frame +X right, +Y down, +Z forward."
+  },
+  "action": {
+    "shape": [
+      8
+    ],
+    "dtype": "float64",
+    "order": "Six UR position targets in control order, tendon command (0 open, 255 closed), belt +X m/s",
+    "bounds": [
+      [
+        -6.2831,
+        6.2831
+      ],
+      [
+        -6.2831,
+        6.2831
+      ],
+      [
+        -3.1415,
+        3.1415
+      ],
+      [
+        -6.2831,
+        6.2831
+      ],
+      [
+        -6.2831,
+        6.2831
+      ],
+      [
+        -6.2831,
+        6.2831
+      ],
+      [
+        0.0,
+        255.0
+      ],
+      [
+        0.0,
+        0.3
+      ]
+    ],
+    "neutral": "Previous servo and jaw commands with belt 0. Use ready ctrl at reset.",
+    "limits": "Reject out-of-range or nonfinite actions before writes. Raw action has no slew limiter. Native motor force limits apply.",
+    "force_limits": [
+      [
+        -150.0,
+        150.0
+      ],
+      [
+        -150.0,
+        150.0
+      ],
+      [
+        -150.0,
+        150.0
+      ],
+      [
+        -28.0,
+        28.0
+      ],
+      [
+        -28.0,
+        28.0
+      ],
+      [
+        -28.0,
+        28.0
+      ],
+      [
+        -5.0,
+        5.0
+      ]
+    ],
+    "substeps": 10,
+    "dt": 0.02
+  },
+  "observation": {
+    "fields": {
+      "joints": {
+        "shape": [
+          6
+        ],
+        "dtype": "float64"
+      },
+      "velocity": {
+        "shape": [
+          6
+        ],
+        "dtype": "float64"
+      },
+      "tcp": {
+        "shape": [
+          12
+        ],
+        "dtype": "float64"
+      },
+      "wrench": {
+        "shape": [
+          6
+        ],
+        "dtype": "float64"
+      },
+      "gripper": {
+        "shape": [
+          3
+        ],
+        "dtype": "float64"
+      },
+      "belt": {
+        "shape": [
+          2
+        ],
+        "dtype": "float64"
+      },
+      "last_control": {
+        "shape": [
+          7
+        ],
+        "dtype": "float64"
+      }
+    },
+    "notes": [
+      "joints rad, velocity rad/s, tcp world xyz m then row-major 3x3 rotation",
+      "wrench local force N then torque Nm including payload weight, gripper estimated width m then left and right touch N",
+      "belt speed m/s and photoeye range m, negative when empty. last_control is raw 7-channel ctrl.",
+      "Finite SI values, no clipping, normalization, delay, artificial noise or stacked history. Partial observations omit task history and object poses.",
+      "Policy images are uint8 RGB HWC. Recording adds metric depth, calibration and separate privileged segmentation. Ground truth poses use red, blue, yellow order."
+    ]
+  },
+  "task": {
+    "instruction": "Sort each part into its matching color bin.",
+    "scope": "1 to 3 indexed parts in a batch. One destination per color.",
+    "acceptance": "Both pads contacting the same part for 6 control samples above 75 mm lift, carry in dual contact within 70 mm of target, open and release there. Then 15 consecutive samples on the designated floor with XY error under 55 mm, height error under 4 mm, upright cosine above 0.96, speed under 0.015 m/s and angular speed under 0.25 rad/s.",
+    "reward": "Sparse +1 for all requested parts settled, -1 for unexpected robot collision, dropped or missed part. Otherwise 0. External policy stops are marked separately.",
+    "timeout_s": 60,
+    "timeout": "truncated",
+    "failure": "Reject steps after termination. Solver warnings and nonfinite states raise."
+  },
+  "randomization": {
+    "enabled_by_default": false,
+    "frequency": "reset",
+    "rng": "NumPy default_rng(seed)",
+    "distributions": "Uniform order permutation, X +/-25 mm, Y +/-15 mm, yaw +/-0.08 rad, mass and inertia same multiplier 0.84 to 1.16, friction 0.89 to 1.12, RGB 0.88 to 1.06 clipped, diffuse light 0.86 to 1.08, top camera XY +/-8 mm, arm damping 0.92 to 1.08, speed 0.05 to specified maximum m/s.",
+    "rejection": "Reject initial penetration over 0.1 mm on first attempt.",
+    "development_seeds": "0 to 10, 42",
+    "evaluation_seeds": "100 through 109"
+  },
+  "validation": {
+    "commands": [
+      "python -m unittest -v test_workcell",
+      "python run.py --policy vision --policy fixture --seed 100 --episodes 10 --speed .3 --randomize",
+      "python run.py --count 1 --seed 42 --randomize --probe",
+      "python run.py --images --stride 25"
+    ],
+    "evidence": "verification.json",
+    "backend": "MuJoCo CPU 4.0.0, macOS arm64. OpenGL observations, Studio Filament preview only.",
+    "limitations": "No moving picks, unseen materials, continuous replenishment, arbitrary language parsing, learned policy scores, safety certification or calibrated real camera data."
+  }
+}
