@@ -76,7 +76,11 @@ The two policies share the same motion planner. The vision baseline uses calibra
 
 `summary.json` reports picks per requested part, placements per pick, completed tasks per episode, elapsed seconds per placement, placements per simulated hour, mean XY and symmetry-adjusted yaw error, drops per pick, episodes with unexpected collisions, recovered retries and parts lost beyond the gate. Undefined ratios are null. Circular parts have no yaw target. External controllers must supply their own retry diagnostics.
 
+The upstream Robotiq mount has two coincident geoms that both contribute to inferred inertia. The regression check preserves their combined 150.003 g and the mass of both silicone pads. Confirm the mount mass against a physical reference before recalibrating it.
+
 ## Collect and replay data
+
+Schema 2 compiles the XML with relative virtual asset names so moving the project preserves the initial model digest. Replay reports `model_check=compiled` for an exact match. For schema 1 binaries with path-dependent digests, `legacy_sources` requires matching MuJoCo version, scene XML, vendor manifests and files, sampled reset parameters and a successful transition-by-transition replay. Keep the original checkout for recordings that use a different XML.
 
 ```sh
 python run.py --images --stride 25 --output runs/sample

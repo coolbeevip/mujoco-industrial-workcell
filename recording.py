@@ -105,6 +105,36 @@ def _source_hashes():
     }
 
 
+def _verify_initial_model(metadata, env):
+    """Match portable MJBs strictly. Validate the sources of path-bound v1 runs."""
+    version = metadata["schema_version"]
+    if version not in (1, 2):
+        raise ValueError("Unknown recording schema")
+    if _model_hash(env.model) == metadata["initial_mjb_sha256"]:
+        return "compiled"
+    if version != 1 or metadata["versions"]["mujoco"] != mujoco.__version__:
+        raise ValueError("Replay model differs from the recorded initial model")
+
+    # Old binaries contain absolute mesh paths. Require identical XML, asset
+    # manifests, actual vendor files and all sampled physical parameters.
+    root = Path(__file__).resolve().parent
+    recorded = metadata["source_sha256"]
+    sources = _source_hashes()
+    for name in ("scene.xml", "vendor/robotiq_2f85/source.json",
+                 "vendor/universal_robots_ur5e/source.json"):
+        if sources.get(name) != recorded.get(name) or name not in sources:
+            raise ValueError(f"Legacy replay dependency differs: {name}")
+        if name.endswith("source.json"):
+            manifest = root / name
+            for rel, digest in json.loads(manifest.read_text())["sha256"].items():
+                if hashlib.sha256((manifest.parent / rel).read_bytes()).hexdigest() != digest:
+                    raise ValueError(f"Legacy replay asset differs: {rel}")
+    for key in ("seed", "options", "parts", "order", "speed", "top_xyz", "light", "damping"):
+        if env.config[key] != metadata["config"][key]:
+            raise ValueError(f"Legacy reset differs: {key}")
+    return "legacy_sources"
+
+
 def _integration_state(env):
     spec = mujoco.mjtState.mjSTATE_INTEGRATION
     state = np.empty(mujoco.mj_stateSize(env.model, spec))
@@ -238,7 +268,7 @@ class Recorder:
         np.savez_compressed(self.path / "privileged.npz", **self.labels)
         dt = (self.series["time"][-1] - self.series["time"][0]) / steps
         metadata = {
-            "schema_version": 1,
+            "schema_version": 2,
             "config": self.config,
             "result": result,
             "versions": {
@@ -333,8 +363,7 @@ def replay(directory, make_env, atol=1e-9, *, record_to=None, stride=10):
     path = Path(directory)
     metadata = json.loads((path / "metadata.json").read_text(encoding="utf-8"))
     env = make_env(metadata["config"])
-    if _model_hash(env.model) != metadata["initial_mjb_sha256"]:
-        raise ValueError("Replay model differs from the recorded initial model")
+    model_check = _verify_initial_model(metadata, env)
     with np.load(path / "trajectory.npz") as src:
         trajectory = dict(src)
     with np.load(path / "privileged.npz") as src:
@@ -373,4 +402,5 @@ def replay(directory, make_env, atol=1e-9, *, record_to=None, stride=10):
                     raise ValueError(f"Replay diverged at step {i} in {key}")
         if recorder:
             recorder.finish(metadata["result"])
-    return {"verified": True, "steps": steps, "max_state_error": maximum}
+    return {"verified": True, "steps": steps, "max_state_error": maximum,
+            "model_check": model_check}

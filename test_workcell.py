@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+from pathlib import Path
 import tempfile
 import unittest
 
@@ -33,6 +34,46 @@ class Foundation(unittest.TestCase):
                 self.assertEqual(
                     hashlib.sha256((path / name).read_bytes()).hexdigest(), digest
                 )
+
+    def test_portable_model_and_mount_inertia(self):
+        from recording import _model_hash
+        from workcell import load_model
+
+        model = load_model(ROOT)
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "scene.xml").write_bytes((ROOT / "scene.xml").read_bytes())
+            (root / "vendor").symlink_to(ROOT / "vendor", target_is_directory=True)
+            self.assertEqual(_model_hash(load_model(root)), _model_hash(model))
+        self.assertNotIn(str(ROOT).encode(), model.paths)
+        # Preserve the upstream aggregate mass until a measured value is available.
+        self.assertAlmostEqual(model.body("base_mount").mass[0], 0.15000285516)
+        for side in ("left", "right"):
+            self.assertGreater(model.body(side + "_silicone_pad").mass[0], 0)
+
+    def test_replay_model_checks(self):
+        env = Workcell(42, randomize=True, timeout=0.04)
+        with tempfile.TemporaryDirectory() as directory:
+            recorder = Recorder(env, directory)
+            while not env.done:
+                action = np.r_[env.data.ctrl, 0]
+                obs, reward, done, truncated, info = env.step(action)
+                recorder.append(action, obs, reward, done, truncated)
+            recorder.finish(info)
+            path = Path(directory) / "metadata.json"
+            meta = json.loads(path.read_text())
+            self.assertEqual(meta["schema_version"], 2)
+            meta["initial_mjb_sha256"] = "0" * 64
+            path.write_text(json.dumps(meta))
+            with self.assertRaisesRegex(ValueError, "Replay model"):
+                replay(directory, Workcell.restore)
+            meta["schema_version"] = 1
+            path.write_text(json.dumps(meta))
+            self.assertEqual(replay(directory, Workcell.restore)["model_check"], "legacy_sources")
+            meta["source_sha256"]["scene.xml"] = "0" * 64
+            path.write_text(json.dumps(meta))
+            with self.assertRaisesRegex(ValueError, "dependency differs"):
+                replay(directory, Workcell.restore)
 
     def test_initialization(self):
         env = Workcell()

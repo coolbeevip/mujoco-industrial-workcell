@@ -2,6 +2,7 @@
 
 import copy
 from functools import lru_cache
+from xml.etree import ElementTree as ET
 
 import mujoco as mj
 import numpy as np
@@ -12,9 +13,20 @@ DT = 0.02
 DEFAULT_TASK = "Sort each part into its matching color bin."
 
 
+def load_model(root):
+    """Compile with relative virtual paths so the MJB is independent of checkout location."""
+    xml = (root / "scene.xml").read_text(encoding="utf-8")
+    assets = {
+        name: (root / name).read_bytes()
+        for node in ET.fromstring(xml).iter()
+        if (name := node.get("file"))
+    }
+    return mj.MjModel.from_xml_string(xml, assets=assets)
+
+
 @lru_cache(maxsize=1)
 def _baseline():
-    return mj.MjModel.from_xml_path(str(ROOT / "scene.xml"))
+    return load_model(ROOT)
 
 
 def pairing(order):
